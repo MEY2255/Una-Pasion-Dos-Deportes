@@ -1,0 +1,125 @@
+body{
+    background-image: url(IMAGENES/MTS3.jpg);
+     background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+.logo{
+   background-color: rgba(89, 89, 250, 0.4);
+  color: #110447;
+  
+}
+nav {
+            background-color: #000000; /* Fondo negro */
+            text-align: center;
+            padding: 10px 0;
+        }
+
+        nav a {
+            color: #ffffff; /* Enlaces blancos */
+            text-decoration: none;
+            padding: 10px 20px;
+            display: inline-block;
+            transition: background-color 0.3s;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            background-color: #cc0000; /* Rojo al pasar el ratón */
+            color: #ffffff;
+        }
+
+
+      
+        /* Pie de Página (Footer) */
+        footer {
+            background-color: #000000;
+            color: #ffffff;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 20px;
+            border-top: 3px solid #0b034e; /* Detalle rojo en el pie de página */
+        }
+
+/* --- Contenedor general --- */
+.content-wrapper {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 0 20px;
+    animation: floating 4s infinite ease-in-out; 
+}
+
+/* El nombre después de @keyframes debe ser IGUAL al de arriba */
+@keyframes floating {
+    0% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-15px); /* Movimiento visible */
+    }
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+
+/* --- Estilo unificado para H1 --- */
+h1 {
+    background-color: rgba(84, 84, 172, 0.7); /* Azul semitransparente */
+    color: #ffffff; /* Cambiado a blanco para mejor contraste, o usa el tuyo #08023a */
+    padding: 15px 20px;
+    
+    /* ELIMINAR ESPACIO INFERIOR */
+    margin-bottom: 0; 
+    margin-top: 25px; /* Espacio con el bloque anterior */
+    
+    /* AJUSTE DE BORDES: Solo redondeado arriba */
+    border-radius: 8px 8px 0 0; 
+    
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+    text-align: center;
+    border-left: 4px solid #cc0000;
+    font-size: 1.5rem;
+    text-transform: uppercase;
+    animation: glow-pulse 3s infinite ease-in-out;
+}
+
+/* --- Estilo unificado para P --- */
+p {
+    background-color: rgba(26, 26, 46, 0.9); /* Fondo oscuro */
+    color: #ffffff;
+    padding: 15px 20px;
+    
+    /* ELIMINAR ESPACIO SUPERIOR */
+    margin-top: 0; 
+    margin-bottom: 15px;
+    
+    /* AJUSTE DE BORDES: Solo redondeado abajo */
+    border-radius: 0 0 8px 8px; 
+    
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+    font-size: 1.05rem;
+    text-align: justify;
+    border-left: 4px solid #cc0000;
+}
+
+/* El primer párrafo (resumen) no tiene H1 arriba, así que le dejamos sus bordes normales */
+p:first-of-type {
+    font-weight: bold;
+    border-left-color: #00bcd4;
+    border-radius: 8px; /* Redondeado completo para el resumen */
+    margin-top: 20px;
+}
+
+
+/* --- PIE DE PÁGINA (Footer) --- */
+footer {
+    background-color: rgba(0, 0, 0, 0.95); /* Casi opaco para el footer */
+    color: #ffffff;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 40px; /* Asegura espacio si el contenido es corto */
+    border-top: 3px solid #0b034e;
+}

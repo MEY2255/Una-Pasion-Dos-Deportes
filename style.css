@@ -1,0 +1,148 @@
+body{
+    background-image: url(IMAGENES/MTS1.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    /* Añadimos un color de fondo de respaldo por si la imagen falla */
+    background-color: #7272b9; 
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+    color: #040347; /* Color de texto base claro */
+    line-height: 1.6;
+}
+
+/* --- NAVEGACIÓN Y ENCABEZADO (Ajustes menores para consistencia) --- */
+.logo{
+   background-color: rgba(89, 89, 250, 0.6); /* Hacemos el fondo un poco menos transparente */
+   color: #110447;
+   display: flex; /* Para centrar la imagen y el título si es necesario */
+   align-items: center;
+   justify-content: space-between;
+   padding: 10px 20px;
+}
+
+.logo h1 {
+    margin: 0;
+    color: white; /* Asegura que el H1 sea blanco */
+}
+
+nav {
+    background-color: rgba(0, 0, 0, 0.8); /* Fondo negro con 80% opacidad */
+    text-align: center;
+    padding: 10px 0;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 20px;
+    display: inline-block;
+    transition: background-color 0.3s;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background-color: #cc0000;
+    color: #ffffff;
+}
+
+
+.content-wr {
+    max-width: 900px;
+    margin: 20px auto; /* Centra el contenido horizontalmente */
+    padding: 0 20px;
+    
+}
+
+/* --- ESTILOS CLAVE PARA LAS ETIQUETAS <P> (NUEVO/MODIFICADO) --- */
+/* Añadimos un contenedor para centrar y limitar el ancho del texto */
+.content-wrapper {
+    max-width: 900px;
+    margin: 20px auto; /* Centra el contenido horizontalmente */
+    padding: 0 20px;
+    animation: glow-pulse 3s infinite ease-in-out;
+}
+
+/* --- Esta animación hace que el borde o la sombra del contenedor brille suavemente,
+ como si la energía del motor estuviera recorriendo el bloque.
+css --- */
+
+@keyframes glow-pulse {
+    0% {
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+    }
+    50% {
+       
+        box-shadow: 0 0 20px rgba(4, 12, 126, 0.9), 0 0 40px rgba(88, 2, 2, 0.7);
+    }
+    100% {
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+    }
+}
+
+h1{
+    text-align: center;
+}
+
+h2 {
+    background-color: rgba(84, 84, 172, 0.7); /* Azul semitransparente */
+    color: #ffffff; /* Cambiado a blanco para mejor contraste, o usa el tuyo #08023a */
+    padding: 15px 20px;
+    
+    /* ELIMINAR ESPACIO INFERIOR */
+    margin-bottom: 0; 
+    margin-top: 25px; /* Espacio con el bloque anterior */
+    
+    /* AJUSTE DE BORDES: Solo redondeado arriba */
+    border-radius: 8px 8px 0 0; 
+    
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+    text-align: center;
+    border-left: 4px solid #cc0000;
+    font-size: 1.5rem;
+    text-transform: uppercase;
+    animation: glow-pulse 3s infinite ease-in-out;
+}
+
+
+/* --- Estilo unificado para P --- */
+p {
+    background-color: rgba(26, 26, 46, 0.9); /* Fondo oscuro */
+    color: #ffffff;
+    padding: 15px 20px;
+    
+    /* ELIMINAR ESPACIO SUPERIOR */
+    margin-top: 0; 
+    margin-bottom: 15px;
+    
+    /* AJUSTE DE BORDES: Solo redondeado abajo */
+    border-radius: 0 0 8px 8px; 
+    
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+    font-size: 1.05rem;
+    text-align: justify;
+    border-left: 4px solid #cc0000;
+}
+
+/* El primer párrafo (resumen) no tiene H1 arriba, así que le dejamos sus bordes normales */
+p:first-of-type {
+    font-weight: bold;
+    border-left-color: #00bcd4;
+    border-radius: 8px; /* Redondeado completo para el resumen */
+    margin-top: 20px;
+}
+
+/* --- PIE DE PÁGINA (Footer) --- */
+footer {
+    background-color: rgba(0, 0, 0, 0.95); /* Casi opaco para el footer */
+    color: #ffffff;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 40px; /* Asegura espacio si el contenido es corto */
+    border-top: 3px solid #0b034e;
+}
+
+
+        
